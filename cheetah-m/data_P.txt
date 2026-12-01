@@ -62,3 +62,5 @@ p(0,-200) s(350,500) "صممي شخصيتكي الفهدة💕."
 https://fhgdhgvhggvfgg.github.io/Cpe-cheetah-/edit_ch/index.html&&edit_ch.png
 p(3600,500) s(550,850) "الفائز بفانارت الشهر 💕😻🔥."
 https://www.tiktok.com/@yasmin.wasef2?_r=1&_t=ZS-9B2BSTVhGI0&&lora_fanart_diamond.png
+p(4200,500) s(450,850) "فانارت ورقي من متابعة مميزة."
+https://www.tiktok.com/@gogo.kasen?_r=1&_t=ZS-9BqzgcT15Sn&&keven_fanart_paper.png
