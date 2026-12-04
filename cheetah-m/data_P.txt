@@ -58,8 +58,8 @@ p(4800,1800) s(380,550) "lora cute 🔥😻."
 https://www.tiktok.com/@noxl_cat?_r=1&_t=ZS-9AifQ7UDNLB&&lora_fanartC.png
 p(4000,1100) s(340,560) "فان ارت من صديقي كريم ."
 https://www.tiktok.com/@m.karim799?_r=1&_t=ZS-9APrfc5buKq&&fanart_2.png
-p(4400,1100) s(340,560) "فانارت من معجب مجهول 🥷"
-keven_fanart_c.png
+p(3200,1800) s(350,500) "strong jeen 💪😼."
+fanart_keven_cool.png
 p(2800,1800) s(350,500) "strong jeen 💪😼."
 https://www.tiktok.com/@nono_20115?_r=1&_t=ZS-9AuLm17jcfd&&jeen_fanartS.png
 p(0,-200) s(350,500) "صممي شخصيتكي الفهدة💕."
