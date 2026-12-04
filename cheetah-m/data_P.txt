@@ -32,6 +32,8 @@ p(1500,1000) s(350,500) "jeen video."
 jeen_video.mp4
 p(1500,1800) s(350,500) "lora queen."
 lora_queen.mp4
+p(1550,1700) s(230,600) xxx
+lora_queen.gif
 p(1100,2300) s(350,500) "المتدربة asia الجديدة"
 asia_video.mp4
 p(1500,2350) s(350,500) "خطة بيع الدجاج على سكان الكواكب"
