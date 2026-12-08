@@ -16,6 +16,7 @@ body1.png
 ziro.png
 #clothes
 clothes1.png
+belly_dancer.png
 ziro.png
 clothes2.png
 clothes3.png

@@ -66,7 +66,7 @@ p(3200,1800) s(350,500) "رسمة من متابع مميز."
 https://www.tiktok.com/@hifex9?_r=1&_t=ZS-9ByhRI0jxEU&&fanart_keven_cool.png
 p(2800,1800) s(350,500) "strong jeen 💪😼."
 https://www.tiktok.com/@nono_20115?_r=1&_t=ZS-9AuLm17jcfd&&jeen_fanartS.png
-p(0,-200) s(350,500) "صممي شخصيتكي الفهدة💕."
+p(-50000,-50000) s(350,500) "صممي شخصيتكي الفهدة💕."
 https://fhgdhgvhggvfgg.github.io/Cpe-cheetah-/edit_ch/index.html&&edit_ch.png
 p(3600,250) s(365,605) "الفائز بفانارت الشهر 💕😻🔥."
 https://www.tiktok.com/@yasmin.wasef2?_r=1&_t=ZS-9B2BSTVhGI0&&lora_fanart_diamond.png
