@@ -62,6 +62,8 @@ p(4800,1800) s(380,550) "lora cute 🔥😻."
 https://www.tiktok.com/@noxl_cat?_r=1&_t=ZS-9AifQ7UDNLB&&lora_fanartC.png
 p(4000,1100) s(340,560) "فان ارت من صديقي كريم ."
 https://www.tiktok.com/@m.karim799?_r=1&_t=ZS-9APrfc5buKq&&fanart_2.png
+p(4400,1100) s(340,500) "amazing fanart 🔥 🦾."
+https://www.tiktok.com/@noxl_cat?_r=1&_t=ZS-9AifQ7UDNLB&&keven_fanart_cool.png
 p(3200,1800) s(350,500) "رسمة من متابع مميز."
 https://www.tiktok.com/@hifex9?_r=1&_t=ZS-9ByhRI0jxEU&&fanart_keven_cool.png
 p(2800,1800) s(350,500) "strong jeen 💪😼."
