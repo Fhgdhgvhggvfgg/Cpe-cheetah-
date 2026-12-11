@@ -44,6 +44,8 @@ p(400,2300) s(350,500) "محارب الثلج الذي يجمد اعدائه ❄
 snow_warrior.mp4
 p(-250,2300) s(600,735) "اصدارات المود"
 https://www.mediafire.com/folder/nywmuq6q30cn5/Code+repository&&mindustry-mods.png
+p(-1050,3100) s(600,735) "العاب apk الرسمية"
+https://www.mediafire.com/folder/qyi4ih8kthjd8/games&&favicon_b.png
 p(-250,3100) s(600,735) "مستودع اللعبة الرسمية الخاصة بالمطور"
 https://fhgdhgvhggvfgg.github.io/Cpe-cheetah-/game_power/&&photo_game.gif
 p(2000,-100) s(290,500) "فان ارت ai من متابع مميز."
