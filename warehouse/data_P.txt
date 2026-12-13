@@ -22,6 +22,8 @@ p(600,-100) s(200,200) "تحديث مطور للعبة(zip)"
 game_power_2.zip
 p(2500,1150) s(300,400) "لانشر apk فيه اغلب الالعاب" 
 cheetah lancher.apk
+p(2500,2500) s(300,400) "لانشر apk فيه اغلب الالعاب وبنسخة مكركة" 
+cheetah lancher crack.apk
 p(2500,1600) s(300,400) "تطبيق تحويل video الى gif مع قص خلفية" 
 video to gif.apk
 p(2500,2050) s(300,400) "مشروع اللعبة على شكل html"
@@ -29,6 +31,8 @@ lancher html.zip
 p(2550,1250) s(200,200) xxx
 photo_game.gif
 p(2550,2150) s(200,200) xxx
+photo_game.gif
+p(2550,2620) s(200,200) xxx
 photo_game.gif
 p(2600,1720) s(100,200) xxx
 output.gif
