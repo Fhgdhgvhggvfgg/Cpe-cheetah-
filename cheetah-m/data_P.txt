@@ -47,7 +47,7 @@ https://www.mediafire.com/folder/nywmuq6q30cn5/Code+repository&&mindustry-mods.p
 p(-1050,3100) s(600,735) "العاب apk الرسمية"
 https://www.mediafire.com/folder/qyi4ih8kthjd8/games&&favicon_b.png
 p(-250,3100) s(600,735) "مستودع اللعبة الرسمية الخاصة بالمطور"
-https://fhgdhgvhggvfgg.github.io/Cpe-cheetah-/game_power/&&photo_game.gif
+https://fhgdhgvhggvfgg.github.io/Cpe-cheetah-/warehouse/index.html&&photo_game.gif
 p(2000,-100) s(290,500) "فان ارت ai من متابع مميز."
 https://www.tiktok.com/@hifex9?_r=1&_t=ZS-9ByhRI0jxEU&&cheetah_wing.png
 p(2800,1100) s(350,500) "This is fan art from one of the best content fans on TikTok 🦾🔥."
